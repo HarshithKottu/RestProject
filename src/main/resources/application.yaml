@@ -1,0 +1,10 @@
+#spring:
+  #datasource:
+    #url: jdbc:mysql://localhost:3306/cloud_vendor?useSSL=false&serverTimezone=UTC
+    #username: root
+    #password: dummy
+
+#JPA Settings
+  # This configuration is for JPA and Hibernate. The Hibernate drops all exisiting tables and creates new ones
+  # based on on each application start.
+  #jpa.hibernate.ddl-auto: create
